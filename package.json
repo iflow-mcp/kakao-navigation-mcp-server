@@ -1,7 +1,10 @@
 {
-  "name": "traffic-data-mcp-server",
+  "name": "@iflow-mcp/kakao-navigation-mcp-server",
   "version": "1.0.0",
-  "main": "index.js",
+  "main": "dist/index.js",
+  "bin": {
+    "kakao-navigation-mcp-server": "dist/index.js"
+  },
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "build": "tsc",
